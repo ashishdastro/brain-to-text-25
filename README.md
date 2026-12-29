@@ -154,3 +154,5 @@ Contributions welcome — this project is intentionally structured for iteration
 
 Kaggle organizers and the research teams making open BCI datasets available —
 this competition pushes the boundary of non-invasive communication technologies.
+
+Ashish Mishra: [US Chess profile](https://ratings.uschess.org/player/16280074)
